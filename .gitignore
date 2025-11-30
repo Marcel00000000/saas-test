@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+.DS_Store
+.env.local
+.env.development
+.env.production
+coverage
+.vscode
+.vercel
+.env*.local
